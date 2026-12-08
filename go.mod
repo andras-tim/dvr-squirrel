@@ -6,11 +6,11 @@ toolchain go1.26.11
 
 require (
 	github.com/BurntSushi/toml v1.6.0
-	github.com/bluenviron/gortsplib/v5 v5.7.0
-	github.com/bluenviron/mediacommon/v2 v2.10.0
+	github.com/bluenviron/gortsplib/v5 v5.7.1
+	github.com/bluenviron/mediacommon/v2 v2.10.1
 	github.com/google/uuid v1.6.0
 	github.com/pion/rtp v1.10.6
-	golang.org/x/net v0.62.0
+	golang.org/x/net v0.63.0
 	golang.org/x/sys v0.50.0
 )
 
